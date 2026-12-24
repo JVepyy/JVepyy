@@ -1,4 +1,4 @@
-*"Real artists ship."* — Steve Jobs
+*"Real artists ship."* 
 
 **[Kalvus](https://apps.apple.com/us/app/kalvus-glow-up-skin-care/id6789928318)** · glow-up and skin care<br>
 **[Snortie](https://apps.apple.com/us/app/snortie-snore-recorder/id6840429543)** · records your snoring and helps you snore less<br>
